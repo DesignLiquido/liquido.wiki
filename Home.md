@@ -9,7 +9,7 @@ Para a construção dessas aplicações, são usadas diferentes linguagens para 
 - [FolEs](https://github.com/DesignLiquido/FolEs): uma linguagem de estilização de páginas de internet;
 - [LinConEs](https://github.com/DesignLiquido/LinConEs): uma linguagem de consultas e modificações a bancos de dados.
 
-Editores baseados no [Visual Studio Code](https://code.visualstudio.com/) suportam essas linguagens, tendo [a extensão da Design Líquido](https://github.com/DesignLiquido/vscode) devidamente instalada. Tanto o Visual Studio Code quanto a extensão da Design Líquido funcionam em qualquer sistem operacional e em qualquer dispositivo.
+Editores baseados no [Visual Studio Code](https://code.visualstudio.com/) suportam essas linguagens, tendo [a extensão da Design Líquido](https://github.com/DesignLiquido/vscode) devidamente instalada. Tanto o Visual Studio Code quanto a extensão da Design Líquido funcionam em qualquer sistema operacional e em qualquer dispositivo.
 
 Há dois padrões de projeto que Liquido suporta: 
 
