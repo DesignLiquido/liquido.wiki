@@ -1,8 +1,9 @@
-Neste artigo, exploraremos a arquitetura MVC (Model-View-Controller) e como ela é implementada no framework Liquido. A arquitetura MVC é um padrão de design amplamente utilizado no desenvolvimento de aplicações web, que divide a aplicação em três componentes principais: Model (Modelo), View (Visão) e Controller (Controlador). Essa divisão facilita a manutenção, escalabilidade e testabilidade do código.
+Neste artigo, exploraremos a arquitetura MVC (Modelo-Visão-Controlador, ou _Model-View-Controller_) e como ela é implementada no _framework_ Liquido. A arquitetura MVC é um padrão de design amplamente utilizado no desenvolvimento de aplicações web, que divide a aplicação em três componentes principais: Modelo (_Model_), Visão (_View_) e Controlador (Controller). Essa divisão facilita a manutenção, escalabilidade e testabilidade do código.
 
 ## Estrutura de diretórios
 
 Ao criar um projeto com o Liquido, a estrutura de diretórios é organizada da seguinte forma:
+
 ```
 meu-projeto-liquido/
 ├── estilos/
@@ -16,10 +17,10 @@ meu-projeto-liquido/
 ```
 - **estilos/**: contém arquivos de estilos [FolEs](https://github.com/DesignLiquido/FolEs) para a apresentação visual de páginas LMHT.
 - **modelos/**: contém os arquivos que definem os modelos de dados.
-- **parciais/**: contém componentes reutilizáveis de interface que podem ser incluídos em várias visões.
+- **parciais/**: contém componentes reutilizáveis da apresentação que podem ser incluídos em várias visões.
 - **publico/**: contém arquivos estáticos, como imagens.
 - **rotas/**: contém os arquivos com extensão `.delegua` que definem as rotas da aplicação.
-- **visoes/**: contém os arquivos [LMHT](https://github.com/DesignLiquido/LMHT).
+- **visoes/**: contém os arquivos de apresentação do sistema, normalmente usando [LMHT](https://github.com/DesignLiquido/LMHT).
 - **.ambiente**: arquivo de configuração do ambiente, onde são definidas variáveis de ambiente, como chaves secretas.
 - **configuracao.delegua**: arquivo principal de configuração, onde o roteamento e outras configurações da aplicação são definidas.
 
@@ -27,7 +28,9 @@ meu-projeto-liquido/
 
 ### Modelo
 
-A camada de Modelo é responsável pela descrição e persistência de dados, definindo as entidades e suas relações. No Liquido, o Modelo é implementado por meio de classes que representam as tabelas do banco de dados e suas propriedades. O framework oferece suporte para operações CLAE (Criar, Ler, Atualizar e Excluir, ou _CRUD: Create, Read, Update, Delete_ em inglês) e facilita a interação com o banco de dados. Veja um exemplo de definição de uma classe do Modelo no Liquido:
+A camada de Modelo é responsável pela descrição e persistência de dados, definindo as entidades e suas relações. No Liquido, o Modelo é implementado por meio de classes que representam as tabelas do banco de dados e suas propriedades. O _framework_ oferece suporte para operações CLAE (Criar, Ler, Atualizar e Excluir, ou _CRUD: Create, Read, Update, Delete_ em inglês) e facilita a interação com o banco de dados. 
+
+Uma entidade de dados, também chamada de Modelo, é uma classe em [Delégua](https://github.com/DesignLiquido/delegua) cujas propriedades representam porções de dados a serem registradas num banco de dados. Por exemplo, se queremos definir uma entidade de artigos para blogs, podemos fazer da seguinte forma:
 
 ```delegua
 classe Artigo {
@@ -37,7 +40,7 @@ classe Artigo {
 }
 ```
 
-O código acima define uma entidade `Artigo` com três propriedades: `id`, `titulo` e `conteudo`, perfeita para modelar blogs.
+Cada propriedade pode ser acrescida de decoradores, que definem comportamentos e validações adicionais. Mais informações sobre esses decoradores podem ser vistas no projeto [`delegua-entidades`](https://github.com/DesignLiquido/delegua-entidades). 
 
 ### Visão
 
