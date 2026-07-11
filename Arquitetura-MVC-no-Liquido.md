@@ -13,7 +13,7 @@ meu-projeto-liquido/
 ├── rotas/
 ├── visoes/
 ├── .ambiente
-└── configuracao.delegua
+└── configuracao.delprops
 ```
 - **estilos/**: contém arquivos de estilos [FolEs](https://github.com/DesignLiquido/FolEs) para a apresentação visual de páginas LMHT.
 - **modelos/**: contém os arquivos que definem os modelos de dados.
@@ -22,7 +22,7 @@ meu-projeto-liquido/
 - **rotas/**: contém os arquivos com extensão `.delegua` que definem as rotas da aplicação.
 - **visoes/**: contém os arquivos de apresentação do sistema, normalmente usando [LMHT](https://github.com/DesignLiquido/LMHT).
 - **.ambiente**: arquivo de configuração do ambiente, onde são definidas variáveis de ambiente, como chaves secretas.
-- **configuracao.delegua**: arquivo principal de configuração, onde o roteamento e outras configurações da aplicação são definidas.
+- **configuracao.delprops**: arquivo principal de configuração, onde o roteamento e outras configurações da aplicação são definidas.
 
 ## Componentes da Arquitetura MVC
 
@@ -53,13 +53,13 @@ A camada de Visão é responsável pela apresentação dos dados ao usuário. No
         <meta nome="keywords" conteudo="HTML, LMHT, Desenvolvimento, Web" />
         <meta nome="author" conteudo="Leonel Sanches da Silva" />
         <meta nome="viewport" conteudo="width=device-width, initial-scale=1.0" />
-        <titulo>Meu blog</titulo>
+        <titulo> Meu blog </titulo>
         
     </cabeça>
     <corpo>
         <artigo>
-            <titulo1>Meu primeiro artigo</titulo1>
-            <p>Este é meu primeiro artigo.</p>
+            <titulo1> Meu primeiro artigo </titulo1>
+            <p> Este é meu primeiro artigo. </p>
         </artigo>
     </corpo>
 </lmht>
